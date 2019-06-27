@@ -1,0 +1,1 @@
+If you have any information for the wiki, make a new page and put the information there.
