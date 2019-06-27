@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/ahmed605/Modern-MCP/1.14.3/LOGOS/LOGO2.png)
+![](https://raw.githubusercontent.com/hypercubemc-github/Modern-Minecraft-Decompiler/master/LOGOS/LOGO3.png)
