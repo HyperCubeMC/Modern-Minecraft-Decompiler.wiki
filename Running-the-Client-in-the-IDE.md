@@ -10,6 +10,6 @@
 
 5. Set the Working dir to a new folder for Minecraft to run, preferably in the root of the project named "runclient" (also if you want to copy Minecraft assets to this folder, do it, this will fix the no sound problem)
 
-6. Set use classpath of module to "modern-mcp_main"
+6. Set "Use classpath of module" to "Modern-Minecraft-Decompiler.main"
 
 7. Click OK
