@@ -1,3 +1,5 @@
+## IntelliJ
+
 1. Set src->main->java folder as sources root.
 2. Create Java Application in run Configuration name it "Client"
 3. Set the Main Class to "mcp.client.Start"
