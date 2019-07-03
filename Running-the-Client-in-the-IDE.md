@@ -1,5 +1,17 @@
 ## IntelliJ
+### Method 1 ( recommended )
+1. run Gradle task genIntellijRuns
 
+2. this must generate 2 run configurations in IntelliJ IDEA
+
+3. in the run configurations options set "Use classpath of module" to "Modern-Minecraft-Decompiler.main" 
+
+4. Click OK and now you can run it directly from IntelliJ IDEA (green run/debug button)
+
+### Method 2
+1. from Gradle tap run runClient task
+
+### Method 3 ( not recommended )
 1. Set src->main->java folder as sources root.
 
 2. Create Java Application in run configuration, name it whatever you want.
