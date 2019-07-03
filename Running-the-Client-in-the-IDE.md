@@ -4,7 +4,7 @@
 
 2. this must generate 2 run configurations in IntelliJ IDEA
 
-3. in the run configurations options set "Use classpath of module" to "Modern-Minecraft-Decompiler.main" 
+3. ~~in the run configurations options set "Use classpath of module" to "Modern-Minecraft-Decompiler_main"~~ 
 
 4. Click OK and now you can run it directly from IntelliJ IDEA (green run/debug button)
 
