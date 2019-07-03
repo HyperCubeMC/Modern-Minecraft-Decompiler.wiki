@@ -20,7 +20,7 @@
 
 4. Set VM options to "-Xincgc -Xmx2048M -Xms2048M" (you can modify the ram if you want).
 
-5. Set "Working directory" to a new folder for Minecraft to run, preferably in the root of the project named "runclient" (also if you want to copy Minecraft assets to this folder, do it, this will fix the no sound problem)
+5. Set "Working directory" to a new folder for Minecraft to run, preferably in the root of the project named "runclient" ~~(also if you want to copy Minecraft assets to this folder, do it, this will fix the no sound problem)~~ <-- you don't need to do this as of the new update
 
 6. Set "Use classpath of module" to "Modern-Minecraft-Decompiler.main"
 
