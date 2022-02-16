@@ -12,4 +12,4 @@
 
 6. Open Gradle Tab (if you can't find it you can display it from View->Tool Windows->Gradle).
 
-7. In the Gradle tab, run Modern-Minecraft-Decompiler->Tasks->mcp->setup.
+7. In the Gradle tab, run Modern-Minecraft-Decompiler->Tasks->setup->setup.
